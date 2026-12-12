@@ -6,7 +6,7 @@ import feast from '../public/assets/img/Kirby_Cafe_Whispy_Woods_Feast_plate.jpg'
 
 export default function Home() {
   return (
-    <div className='max-w-10xl mx-auto'>
+    <div>
       <header 
         className="animate-float-in relative bg-header-kirby bg-cover bg-center bg-no-repeat min-h-[500px] flex flex-col items-center justify-center text-center p-10 shadow">
         {/*Capa semitransparente para que se vea el texto */}
