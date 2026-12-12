@@ -1,0 +1,39 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+/*Colores*/
+    --color-pink: #ff85b3;
+    --color-pink-dark: #e05288;
+    --color-cream: #fff9f2;
+    --color-star: #ffd166;
+    --color-cocoa: #3d2c2e;
+    /*Modo oscuro*/
+    --color-dream-bg: #1a1423;
+    --color-dream-text: #f8f0fb;
+
+/*Tipografía*/
+    --font-display: "Poppins", sans-serif;
+
+/*Animación*/
+    --animate-float-in: floatIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    @keyframes floatIn {
+      0% {
+        opacity: 0;
+        transform: translateY(24px) scale(0.96);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+}
+
+
+/*Imágenes*/
+.bg-header-kirby {
+    background-image: url('../public/assets/img/kirbyFondo.jpg');
+}
+.bg-stripePink{
+    background-image: url('../public/assets/img/stripePink.jpg');
+}
