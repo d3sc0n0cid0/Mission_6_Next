@@ -37,3 +37,10 @@
 .bg-stripePink{
     background-image: url('../public/assets/img/stripePink.jpg');
 }
+
+html{
+    background-color: #f593b8;
+}
+html.dark{
+    background-color: #c6386e;
+}
