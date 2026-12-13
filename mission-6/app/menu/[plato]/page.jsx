@@ -9,7 +9,7 @@ export default async function DetallePlatoPage({ params }) {
     cache: 'no-store',
   });
 
-  // Si el plato no existe, salta tu archivo app/menu/[plato]/not-found.jsx
+  // Si el plato no existe, sale el not-found
   if (res.status === 404) {
     notFound();
   }
@@ -25,14 +25,22 @@ export default async function DetallePlatoPage({ params }) {
       <Link href="/" className="underline mb-4 inline-block">
         ← Volver al inicio
       </Link>
-      <img
-        src={datosPlato.imagen}
-        alt={datosPlato.alt}
-        className="w-full h-auto rounded-lg mb-4"
-      />
-      <h1 className="text-3xl font-bold text-pink">{datosPlato.nombre}</h1>
-      <p className="text-xl font-semibold my-2">{datosPlato.precio} €</p>
-      <p className="text-cocoa dark:text-cream">{datosPlato.descripcion}</p>
+      <div className="bg-cream/75 dark:bg-dream-bg/80 p-5 rounded-lg hover:scale-102 border-star hover:border-2">
+        <h3 className="font-bold text-left p-2 text-pink dark:text-pink-dark">
+          {datosPlato.nombre}
+        </h3>
+        <div className=" grid grid-cols-1 md:grid-cols-2 gap-4 " >
+          <p className=" text-cocoa dark:text-cream " >
+            {datosPlato.descripcion}
+          </p>
+          <img 
+            className="w-full h-auto rounded-lg object-cover" 
+            src={datosPlato.imagen}
+            alt={datosPlato.alt}
+          />
+          <p className="text-xl font-semibold my-2 text-center">{datosPlato.precio} €</p>
+        </div>
+      </div>
     </main>
   );
 }

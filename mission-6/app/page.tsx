@@ -41,9 +41,16 @@ export default function Home() {
                   <p className=" text-cocoa dark:text-cream " >
                    The familiar Kirby burger is ready for summer too!
                     A stylish, juicy burger topped off with sunglasses, served with refreshing lemon and rich gorgonzola pasta. This is a dish that lets you enjoy summer in Dream Land.</p>
-                  <Link href="/menu/summer-kirby-burger" className="inline-block">
-                    <img className="block max-w-full h-auto rounded-lg" src={burgerImg.src} alt="burger Kirby"/>
-                  </Link>
+                  <Link 
+                      href="/menu/summer-kirby-burger" 
+                      className="block w-full sm:w-48 shrink-0"
+                    >
+                      <img 
+                        className="w-full h-auto rounded-lg object-cover" 
+                        src={burgerImg.src} 
+                        alt="burger Kirby" 
+                      />
+                    </Link>
                 </div>
               </div>
 
@@ -54,7 +61,16 @@ export default function Home() {
                 <div className="flex flex-col sm:flex-row items-center gap-4" >
                   <p className=" text-cocoa dark:text-cream " >
                    The hardworking Waddle Dees have finally appeared as a Kirby Café burger! This is a healthy dish that's easy on the stomach, made with soy meat and avocado.</p>
-                  <img className="block max-w-full h-auto rounded-lg" src={burgerImg2.src} alt="burger Wadeldee"/>
+                  <Link 
+                      href="/menu/waddle-dee-hamburger" 
+                      className="block w-full sm:w-48 shrink-0"
+                    >
+                      <img 
+                        className="w-full h-auto rounded-lg object-cover" 
+                        src={burgerImg2.src} 
+                        alt="burger waddle" 
+                      />
+                    </Link>
                 </div>
               </div>
 
@@ -66,7 +82,16 @@ export default function Home() {
                   <p className=" text-cocoa dark:text-cream " >
                     This squid-ink seafood curry is perfect for summer. Turmeric rice and rice flour are used to portray Popstar with two "rings".                  
                   </p>
-                  <img className="block max-w-full h-auto rounded-lg" src={curry.src} alt="curry"/>
+                    <Link 
+                      href="/menu/popstar-curry" 
+                      className="block w-full sm:w-48 shrink-0"
+                    >
+                      <img 
+                        className="w-full h-auto rounded-lg object-cover" 
+                        src={curry.src} 
+                        alt="burger Kirby" 
+                      />
+                    </Link>
                 </div>
               </div>
 
@@ -79,7 +104,16 @@ export default function Home() {
                     This plate is a hearty feast.
                     (Creamy spinach pasta, chicken teriyaki with apple ginger sauce, pilaf, potato salad, and a petit dessert.)
                   </p>
-                  <img className="block max-w-full h-auto rounded-lg" src={feast.src} alt="feast" />
+                  <Link 
+                      href="/menu/whispy-woods-feast" 
+                      className="block w-full sm:w-48 shrink-0"
+                    >
+                      <img 
+                        className="w-full h-auto rounded-lg object-cover" 
+                        src={feast.src} 
+                        alt="feast" 
+                      />
+                    </Link>
                 </div>
               </div>
           </div>
