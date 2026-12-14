@@ -2,9 +2,16 @@ import { notFound } from 'next/navigation.js';
 import FormularioVotacion from './FormularioVotacion.jsx';
 
 export default async function VotarPlato() {
-  const res = await fetch('http://localhost:3000/api/votaciones', {
+
+  const baseUrl =
+    process.env.NODE_ENV === 'production'
+      ? 'https://mission-6-next.vercel.app'
+      : 'http://localhost:3000';
+
+  const res = await fetch(`${baseUrl}/api/votaciones`, {
     cache: 'no-store',
   });
+
   if(res.status===404){
     return notFound();
   }

@@ -15,3 +15,6 @@ Las 2 decisiones más discutibles de tu código y qué alternativa descartaste e
 1. Inicialmente quería hacer algo más, pero relamente debido al poco tiempo que podía pasar haciendo esta entrega tuve que contentarme con algo más simple pero bastante funcional. Me hubiera gustado poner una carta entera mostrando todos los platos
 
 2. me hubiera gustado hacer algo diferente al kirbycafé pero al final me gustó la idea de acabar lo que empecé en la enterior práctica 
+
+
+url: https://mission-6-next.vercel.app
