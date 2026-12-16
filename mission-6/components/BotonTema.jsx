@@ -15,8 +15,6 @@ export default function BotonTema(){
       localStorage.setItem('tema', esOscuro ? 'dark' : 'light')
     }
 
-
-
     return(
         <>
             <li className="hover:text-cream dark:hover:text-star"><button onClick={toggleTema}>Cambiar Tema</button></li>
