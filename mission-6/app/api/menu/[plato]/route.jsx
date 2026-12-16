@@ -42,14 +42,11 @@ if (!globalThis._menuKirby) {
     },
   ];
 }
-
 export async function GET(request, { params }) {
   const { plato } = await params;
   const encontrado = globalThis._menuKirby.find((item) => item.slug === plato);
-
   if (!encontrado) {
     return NextResponse.json({ error: 'Plato no encontrado' }, { status: 404 });
   }
-
   return NextResponse.json(encontrado);
 }
